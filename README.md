@@ -5,6 +5,12 @@
 <p align="center"><strong>A project concept for analyzing an email and explaining signals that may indicate spam or phishing.</strong></p>
 **Live link:** [https://react-9b4hnx.onspace.build/](https://react-9b4hnx.onspace.build/)
 
+## Live preview
+
+![Live screenshot of SpamShield — Email Risk Analysis Concept](docs/screenshots/live-preview.png)
+
+[Open the live app →](https://react-9b4hnx.onspace.build/)
+
 ## Intended workflow
 
 ```mermaid
